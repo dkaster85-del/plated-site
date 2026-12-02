@@ -33,12 +33,12 @@
 <main>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Kaiser Axiom LLC &middot; Last updated 3 November 2026</p>
+<p class="sub">Kaiser Axiom LLC &middot; Last updated 2 December 2026</p>
 
 <p>Plated Fitness (&ldquo;Plated&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a nutrition and training app. This policy explains what we collect, why, who else sees it, and how you get rid of it. It covers the Plated iOS and Android apps and the accounts behind them.</p>
 
 <div class="callout">
-  <p><strong>The short version.</strong> We collect what the app needs to work: your account details, the food and workouts you log, and anything you choose to post. We do not sell your data, the ads on the free plan are non-personalised, and we never use your health data for marketing. Sensitive things like your GPS routes and heart rate sync privately to your own account and are never shown to other users. You can delete your account and everything in it from inside the app, immediately, without asking us.</p>
+  <p><strong>The short version.</strong> We collect what the app needs to work: your account details, the food and workouts you log, and anything you choose to post. We do not sell your data, the ads on the free plan are non-personalised, and we never use your health data for marketing. Sensitive things like your GPS routes and heart rate sync privately to your own account and are never shown to other users. If you join a clan, its members see which days you trained, never what you did. You can delete your account and everything in it from inside the app, immediately, without asking us.</p>
 </div>
 
 <h2>1. Who we are</h2>
@@ -64,14 +64,20 @@
   <li><strong>Nutrition</strong> &mdash; the foods you log, portion sizes, meals, calories and macronutrients, and your logging streak.</li>
   <li><strong>Training</strong> &mdash; workouts, exercises, sets, reps, weights, cardio sessions, duration and distance.</li>
   <li><strong>Body metrics</strong> &mdash; body weight history and any measurements you record.</li>
-  <li><strong>Heart rate</strong> &mdash; read live during a workout from a connected Bluetooth chest strap, or from Apple Health if you grant permission.</li>
+  <li><strong>Heart rate and calories burned</strong> &mdash; read live during a workout from a connected Bluetooth chest strap, from your Apple Watch, or from Apple Health if you grant permission.</li>
 </ul>
 
 <h3>Apple Health (HealthKit)</h3>
-<p>If you enable Apple Health sync on iOS, Plated <strong>reads</strong> your heart rate so it can be displayed during a workout, and your daily steps and walking distance for the Progress tab, and <strong>writes</strong> completed workout sessions back to Apple Health so they appear alongside your other activity.</p>
+<p>If you enable Apple Health sync on iOS, Plated <strong>reads</strong> your heart rate so it can be displayed during a workout, and your daily steps and walking distance for the Progress tab. It <strong>writes</strong> completed workouts back to Apple Health, with their heart rate and the active and resting calories burned, so they appear alongside your other activity. During a workout, Plated can run it as an Apple Health workout session, which collects your heart rate and calories from your Apple Watch or compatible headphones while it runs.</p>
 <div class="callout">
   <p>Data obtained through HealthKit is never used for advertising, marketing, or use-based data mining; is never sold; and is never shared with any third party or data broker. It is used only to provide the features described here. Heart-rate readings recorded during a workout sync to your own private account so your training history follows you between devices &mdash; they are never stored in iCloud and never shown to other users unless you turn on &ldquo;Show heart rate on the post&rdquo; when posting a workout. Then that workout&rsquo;s average and heart-rate chart are shown to the people who can see the post, and nothing else. Steps and walking distance stay on your device. You can revoke Plated&rsquo;s Health access at any time in the iOS Settings app under Privacy &amp; Security &rarr; Health.</p>
 </div>
+
+<h3>Apple Watch</h3>
+<p>The Plated app for Apple Watch (part of Plated Pro) runs your workout as an Apple Watch workout: the watch measures your heart rate and calories and saves the workout to Apple Health, and sends your sets and heart rate to Plated on your iPhone, where they are kept like any other workout. The watch also shows today&rsquo;s calories and macros, your saved workouts and your recent foods, which it gets from your iPhone. When you say what you ate on the watch, the recording goes to your iPhone, which turns it into text as described under &ldquo;Your voice&rdquo; below; the recording is not kept.</p>
+
+<h3>Your voice</h3>
+<p><strong>Say what you ate</strong> (part of Plated Pro) uses your microphone and Apple&rsquo;s speech recognition to turn what you say into text. Apple may process the audio to do this, under Apple&rsquo;s own privacy policy; Plated never receives or stores the recording. The text, with the names of foods you have logged recently, goes to our server and to Google&rsquo;s Gemini API to work out which foods you meant (see section 4). Nothing is logged until you have checked the list. The microphone and speech recognition are used only while you are saying a meal, and you can turn either off in the iOS Settings app.</p>
 
 <h3>Location</h3>
 <p>When you start an outdoor cardio session, Plated uses your precise location &mdash; including in the background, so the run keeps recording with your phone locked &mdash; to draw your route and measure distance and elevation.</p>
@@ -111,12 +117,13 @@
 <table>
   <tr><th>Provider</th><th>What it handles</th></tr>
   <tr><td>Supabase</td><td>Our database, authentication, file storage and server functions. Nearly all your data lives here.</td></tr>
-  <tr><td>Google (Gemini API)</td><td>Powers the AI label scanner, AI food lookup, and the first-pass triage of reported content. Receives the photo or text of the item being analysed. Not used to train Google&rsquo;s models.</td></tr>
+  <tr><td>Google (Gemini API)</td><td>Powers the AI label scanner, AI food lookup, Say what you ate, and the first-pass triage of reported content. Receives the photo or text of the item being analysed; for Say what you ate, the words you said and the names of your recent foods. Not used to train Google&rsquo;s models.</td></tr>
   <tr><td>FatSecret</td><td>Licensed food and restaurant nutrition database, queried by search term through our own server. It receives the search query, not your identity.</td></tr>
   <tr><td>Open Food Facts, USDA FoodData Central</td><td>Public food databases we query by barcode or search term. They receive the search query, not your identity.</td></tr>
   <tr><td>Expo</td><td>Delivers push notifications and app updates.</td></tr>
   <tr><td>Sentry</td><td>Receives crash reports (see &ldquo;Information collected automatically&rdquo;). No account details, logs or health data.</td></tr>
   <tr><td>Google AdMob</td><td>Serves the non-personalised banner ads shown on the free plan. Receives a device identifier, IP address and ad interaction data; see &ldquo;Advertising on the free plan&rdquo; above. Not used if you subscribe to Pro.</td></tr>
+  <tr><td>Apple (speech recognition)</td><td>Turns what you say to Say what you ate into text, on your iPhone or on Apple&rsquo;s servers (see &ldquo;Your voice&rdquo;). We receive only the text.</td></tr>
   <tr><td>Apple, RevenueCat</td><td>Process and validate in-app subscription purchases. We receive only whether your subscription is active and when the period ends.</td></tr>
   <tr><td>Stripe</td><td>Processes subscription payments made outside the iOS app.</td></tr>
 </table>
@@ -126,30 +133,34 @@
 
 <h2>5. What other users see</h2>
 <p>Your profile, posts, comments and the workout and achievement summaries on your profile are visible to other users. Workouts are posted only when you choose to: a finished workout can be saved without posting it. You control the reach of what you post with the <strong>Profile Visibility</strong> setting in the app: set to Private, only followers you approve see your posts, stats, workout history and follower list. This is enforced by our database, not only by the app. Your email address, date of birth, food logs, body weight and body measurements are never shown to other users. A workout&rsquo;s heart rate and GPS route are shown only on a post where you turned them on, and a route always without its start and finish, as described above.</p>
+<p><strong>Clans.</strong> A clan is up to five people who keep each other on track. If you join one, its members see your display name, username and photo, your weekly workout target, and the days you trained. They never see what you lifted, ate or weighed. Members can send each other a poke, which arrives as a notification, and can turn pokes and clan notifications off. Invitations go only between people who follow each other, and you can leave a clan at any time.</p>
 
 <h2>6. Keeping it, and deleting it</h2>
 <p>We keep your data for as long as your account exists. <strong>You can delete your account from inside the app</strong> &mdash; Profile &rarr; Delete Account &mdash; and it takes effect immediately, with no request to us and no waiting period.</p>
 <p>Deleting your account removes your profile, logs, media, posts, likes, follows and subscription record. Comments you left on other people&rsquo;s posts are anonymised to <code>[deleted]</code> rather than removed, so that other people&rsquo;s conversations do not collapse into holes. Backups are purged on a rolling 30-day cycle.</p>
 
 <h2>7. Your rights</h2>
-<p>Depending on where you live, you may have the right to access, correct, export, restrict, or delete your personal data, to object to processing, and to withdraw consent. Most of these you can exercise directly in the app; for anything else, email us and we will action it within 30 days, free of charge. If you are in the EEA or UK, our legal bases are performance of a contract (providing the app), your consent (Health data, location, notifications), and our legitimate interests (security and abuse prevention, and occasional emails about the app, which you can opt out of at any time). You have the right to complain to your local data protection authority.</p>
+<p><strong>Your health data and your consent.</strong> Your food log, body weight, body measurements and workouts, and anything you choose to bring in from Apple Health, are health data. We ask for your separate consent before we keep any of it, on its own screen after you sign up. We use it only to run Plated for you: your targets, charts and streaks. We never sell it and never use it for ads. You can withdraw your consent at any time in Profile &rarr; Settings &rarr; Health data consent. Plated can&rsquo;t keep your logs without it, so withdrawing deletes your account and everything in it, as described in section 6.</p>
+<p>Depending on where you live, you may have the right to access, correct, export, restrict, or delete your personal data, to object to processing, and to withdraw consent. Most of these you can exercise directly in the app; for anything else, email us and we will action it within 30 days, free of charge. If you are in the EEA or UK, our legal bases are performance of a contract (providing the app), your consent (health data, location, the microphone and speech recognition, notifications), and our legitimate interests (security and abuse prevention, and occasional emails about the app, which you can opt out of at any time). You have the right to complain to your local data protection authority.</p>
 
 <h2>8. Security</h2>
 <p>All traffic between the app and our servers is encrypted in transit with TLS. Data is protected at rest by our hosting provider. Access to your rows is enforced at the database level by row-level security policies, so one user&rsquo;s account cannot read another&rsquo;s. Subscription entitlements can only be granted by a verified payment webhook, never by the app itself. No system is perfectly secure, but we take this seriously and fix what we find.</p>
 
 <h2>9. Children</h2>
-<p>Plated is not intended for children under 13, and we do not knowingly collect data from them. We ask for your date of birth at signup for this reason. If you believe a child has given us personal data, email us and we will delete it.</p>
+<p>To sign up for Plated you must be at least 13 in the United States, at least 16 everywhere else, and at least 18 in India. We do not knowingly collect data from anyone younger. We ask for your date of birth at signup for this reason. If you believe a child has given us personal data, email us and we will delete it.</p>
 
-<h2>10. International transfers</h2>
-<p>Our providers operate in the United States and elsewhere. Where data is transferred out of the EEA or UK, it is protected by Standard Contractual Clauses or an equivalent safeguard.</p>
+<h2>10. Where your data is kept</h2>
+<p>Plated is run by Kaiser Axiom LLC in the United States, and your account and everything in it are stored on servers in the United States (our database provider, Supabase, in its US East region). The other providers in section 4 also process data mainly in the United States. If you use Plated from another country, your data is transferred to and kept in the United States.</p>
+<p>The United States has no single national privacy law like those in many other countries. Protections come from federal rules for particular sectors and from state laws, such as California&rsquo;s. Wherever you are, we apply this policy to your data, keep it only as long as section 6 says, and require our providers to protect it and use it only to provide their service to us.</p>
+<p>If you are in Japan, this section is the information about the country your data goes to and its privacy system. If you are in Canada, Singapore or another country that asks for a person responsible for personal data, that is our privacy officer, reachable at the address in section 12.</p>
 
 <h2>11. Changes</h2>
 <p>If we change this policy materially we will update the date above and notify you in the app before the change takes effect. Continued use after that means you accept the revised policy.</p>
 
 <h2>12. Contact</h2>
-<p>Questions, requests, or complaints: <a href="mailto:support@plated-fitness.com">support@plated-fitness.com</a>, or by post to Kaiser Axiom LLC, 2501 Chatham Rd, Suite N, Springfield, IL 62704, USA.</p>
+<p>Questions, requests, or complaints, including to our privacy officer: <a href="mailto:support@plated-fitness.com">support@plated-fitness.com</a>, or by post to Kaiser Axiom LLC, 2501 Chatham Rd, Suite N, Springfield, IL 62704, USA.</p>
 
-<footer>Plated &middot; Kaiser Axiom LLC &middot; Privacy Policy &middot; Last updated 3 November 2026</footer>
+<footer>Plated &middot; Kaiser Axiom LLC &middot; Privacy Policy &middot; Last updated 2 December 2026</footer>
 
 </main>
 </body>
