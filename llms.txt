@@ -8,7 +8,7 @@ Plated is free to download. These are free: food logging, the barcode scanner, m
 
 ## Plated Pro
 
-Plated Pro is an optional subscription: $9.99 a month or $59.99 a year in the US (prices as of November 2026), with a 7-day free trial, billed through Apple. It adds progressive overload suggestions (the next weight and reps, worked out from your history), training analytics and a muscle heatmap, the AI label scanner and AI food lookup, Fill My Macros dinner suggestions, micronutrients against the Daily Value, live heart rate from a strap or watch, the full workout history, comparing lifts with friends, and unlimited workout templates.
+Plated Pro is an optional subscription: $9.99 a month or $59.99 a year in the US (prices as of November 2026), with a 7-day free trial, billed through Apple. It adds progressive overload suggestions (the next weight and reps, worked out from your history), training analytics and a muscle heatmap, the AI label scanner and AI food lookup, Fill My Macros dinner suggestions, micronutrients against the Daily Value, live heart rate from a strap or watch, the full workout history, comparing your calendar and muscle heatmap with friends, rest-day targets, the plate calculator, workout, exercise, set and streak stickers, your day's totals with a food counted in as you log it, and unlimited workout templates. Comparing one lift from a friend's post with your own is free.
 
 Calorie and macro targets in Plated are estimates from formulas and the numbers you enter. They are not medical or nutrition advice.
 
