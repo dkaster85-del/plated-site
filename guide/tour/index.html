@@ -169,19 +169,20 @@ const CHAPTERS = [
       { l: '🔔', n: '<b>Notifications</b>: likes, comments, follows and requests. An orange count means something is unread.' },
       { l: 'Goals', n: '<b>Goals</b> sets your calorie and macro targets from your stats and your goal, or your own numbers.' } ] },
     { r: [18, 128, 565, 96], t: 'Pick a day', b: 'Tap a date to open it. A dot means you logged food that day, and today has a ring. The arrows move a day at a time; swipe the strip to jump a week. Whatever you log goes on the day you have open, so you can fill in yesterday or plan tomorrow.' },
-    { r: [18, 244, 565, 78], t: 'The day at a glance', b: 'The date, and three things beside it.', o: [
+    { r: [18, 244, 565, 78], t: 'The day at a glance', b: 'The date, and the things beside it.', o: [
       { l: '🔥 113', n: '<b>Your streak</b>: days in a row you have logged food.' },
       { l: 'Training day ⇄', n: '<b>Training day / Rest day</b>: tap to switch this one day. With rest-day targets on, a rest day gets fewer carbs.', pro: true },
-      { l: 'Summary', n: '<b>Summary</b>: your averages over a week, a month or any range you choose.' } ] },
+      { l: 'Summary', n: '<b>Summary</b>: your averages over a week, a month or any range you choose.' },
+      { l: '⚙', n: '<b>Tools & settings</b>: the gear beside Summary opens the panel of tools.' } ] },
     { r: [18, 328, 565, 112], t: 'Calories', b: 'The big number is what you have eaten, against your target, with how much is left. The bar fills as you go and turns red if you go over.' },
-    { r: [30, 458, 540, 202], t: 'Protein, carbs and fat', b: 'Each ring shows the grams you have eaten in the middle and your target underneath. Tap one for a closer look.' },
-    { r: [18, 680, 565, 70], t: 'Tools & settings', b: 'Tap to open the panel. It holds four tools.', o: [
+    { r: [30, 458, 540, 202], t: 'Protein, carbs and fat', b: 'Each ring shows the grams you have eaten in the middle and your target underneath. Tap one for a closer look. Scroll down the meals and a slim bar keeps the day\'s calories and P, C and F grams at the top; tap it to come back here.' },
+    { r: [18, 680, 565, 70], t: 'Tools & settings', b: 'Tap the gear at the right of the day\'s heading, beside <b>Summary</b>, to open the panel. (In this older picture it is a row here.) It holds four tools.', o: [
       { l: 'Meal layout', n: '<b>Meal layout</b>: Breakfast, Lunch, Dinner and Snack, or numbered meals.' },
       { l: 'Rest-day targets', n: '<b>Rest-day targets</b>: lower carbs and calories on the days you rest.', pro: true },
       { l: 'Calorie calculator', n: '<b>Calorie calculator</b>: turn any grams of protein, carbs and fat into a calorie total.', pro: true },
       { l: 'Micronutrients', n: '<b>Micronutrients</b>: vitamins and minerals for the day against the FDA Daily Value.', pro: true } ] },
     { r: [20, 776, 562, 78], t: 'Log a food', b: 'Two ways in.', o: [
-      { l: 'Search', n: '<b>Search foods and restaurants</b>: type a food, a brand or a restaurant meal. Your own foods and recent foods come first; tap one, pick the amount and tap <b>Add</b>.' },
+      { l: 'Search', n: '<b>Search foods and restaurants</b>: type a food, a brand or a restaurant meal. Your own foods come first, the one you logged most recently at the top; tap one, pick the amount and tap <b>Add</b>. Plated Pro shows your day with the food counted in as you choose the amount.' },
       { l: 'Scan', n: '<b>The orange scan button</b> reads a barcode with the camera and opens the food, ready to log.' } ] },
     { r: [20, 864, 520, 52], t: 'Shortcuts', b: 'Three links under the search box.', o: [
       { l: 'Create food', n: '<b>Create food</b>: type in a label, or scan it with AI (Pro). Your foods appear under <b>My foods</b>; tap ••• on one to edit or delete it.' },
@@ -241,10 +242,10 @@ const CHAPTERS = [
   ]},
   { id: 'progress', name: 'Progress', img: 'steps', steps: [
     { r: [18, 128, 565, 480], t: 'Workout calendar', b: 'Every day you trained is a filled orange circle; today has a ring. Tap a filled day to see that day\'s sessions, exercises and sets. The arrows change month, and the count at the bottom is every day you have ever trained. Free accounts browse the last 60 days.' },
-    { r: [395, 650, 190, 46], t: 'Steps & distance', b: 'From Apple Health, on iPhone. Connect it once from this card.', o: [
+    { r: [395, 650, 190, 46], t: 'Steps & distance', b: 'From Apple Health on iPhone, or Health Connect on Android. Connect it once from this card.', o: [
       { l: 'Steps', n: '<b>Steps</b>: the big number is today\'s steps.' },
       { l: 'mi', n: '<b>mi</b> (or km): walking and running distance instead.' },
-      { l: '↻', n: '<b>Reload</b>: fetch the latest from Apple Health.' } ] },
+      { l: '↻', n: '<b>Reload</b>: fetch the latest from Apple Health or Health Connect.' } ] },
     { r: [18, 800, 565, 290], t: 'The steps chart', b: 'Tap a bar to show that day\'s figure in place of today\'s. Under the chart, pick 7D, 14D, 30D, 90D, 1Y or a custom range; longer ranges show weekly or monthly bars, with the total and daily average below.' },
     { img: 'muscle', r: [375, 130, 212, 46], t: 'Muscle map window', b: 'How far back the muscle map looks.', pro: true, o: [
       { l: '7D', n: '<b>7D</b>: the last week.' },
@@ -262,7 +263,7 @@ const CHAPTERS = [
     { r: [20, 958, 360, 40], t: 'Highlights', b: 'Badges you can open.', o: [
       { l: '🏆 2 PRs', n: '<b>PRs</b>: the records set in this workout. On your own post, make a PR sticker from here.' },
       { l: '♥ 136 avg bpm', n: '<b>Heart rate</b>: the session\'s heart-rate chart.' } ] },
-    { r: [22, 1010, 556, 56], t: 'Exercises', b: 'Tap to list every exercise and its sets. Tap an exercise to compare it with your own, or <b>Add to my library</b> to keep it (Pro on other people\'s posts).' },
+    { r: [22, 1010, 556, 56], t: 'Exercises', b: 'Tap to list the exercises, one line each. Tap an exercise for its sets, then <b>Compare with mine</b>, or <b>Add to library</b> to keep it (Pro).' },
     { r: [14, 1072, 574, 42], t: 'Like, comment, save', b: 'Under every post.', o: [
       { l: '♥', n: '<b>Like</b>: tap again to unlike. The author is told.' },
       { l: '💬', n: '<b>Comments</b>: read and add comments.' },
