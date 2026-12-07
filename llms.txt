@@ -20,6 +20,7 @@ Calorie and macro targets in Plated are estimates from formulas and the numbers 
 - [How to choose a free macro tracker app](https://plated-fitness.com/blog/free-macro-tracker-app/)
 - [Macro calculator](https://plated-fitness.com/tools/macro-calculator/): daily calories and grams of protein, carbs and fat for adults, from sex, age, height, weight, activity and training goal, using the Mifflin-St Jeor equation and the same rules Plated uses to set targets (shown step by step on the page)
 - [Weight converter](https://plated-fitness.com/tools/weight-converter/): kilograms and pounds, and grams and ounces, both ways, with tables for weight plates, common lift totals and food servings
+- [Exercise library](https://plated-fitness.com/exercises/): the exercises in Plated's exercise list that have a picture, by muscle group, with step-by-step guides to 25 main lifts (bench press, back squat, deadlift, pull-up and others) and the muscles each one works
 - [Download on the App Store](https://apps.apple.com/app/apple-store/id6784593510?pt=129024014&ct=llms-txt&mt=8)
 
 ## How to use Plated
