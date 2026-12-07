@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6784593510">
+<title>Macro Calculator: Daily Calories, Protein, Carbs and Fat | Plated</title>
+<meta name="description" content="Work out your daily calories and grams of protein, carbs and fat from your body, how active you are and what you train for. The same formula Plated uses to set targets.">
+<link rel="canonical" href="https://plated-fitness.com/tools/macro-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://plated-fitness.com/tools/macro-calculator/">
+<meta property="og:title" content="Macro calculator: your daily calories, protein, carbs and fat">
+<meta property="og:description" content="From your body, your week and your goal, with every step of the formula shown.">
+<meta property="og:image" content="https://plated-fitness.com/assets/blog/macros-grams.jpg">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/restaurants/restaurants.css">
+<link rel="stylesheet" href="/blog/blog.css">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://plated-fitness.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Macro calculator", "item": "https://plated-fitness.com/tools/macro-calculator/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Macro calculator",
+  "url": "https://plated-fitness.com/tools/macro-calculator/",
+  "description": "Estimates daily calories and grams of protein, carbs and fat for adults from sex, age, height, weight, activity level and training goal, using the Mifflin-St Jeor equation and the rules Plated uses to set targets.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "publisher": { "@type": "Organization", "@id": "https://plated-fitness.com/#organization", "name": "Kaiser Axiom LLC" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is TDEE?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Total daily energy expenditure: an estimate of the calories you burn in a day, counting your training and everything else. It is your resting rate (BMR) times a factor for how active your week is. Eating about your TDEE keeps your weight about where it is." }
+    },
+    {
+      "@type": "Question",
+      "name": "How much protein should I eat?",
+      "acceptedAnswer": { "@type": "Answer", "text": "This calculator, like Plated, sets protein from body weight: 1.2 g per lb to build muscle, 1.1 g for strength, 1.25 g for a recomp, 1.0 g to maintain and 1.2 g to lose fat. In kilograms that is about 2.2 to 2.75 g per kg." }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is a macro calculator?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It is an estimate. The formula gives the average for people with your age, height, weight and activity, not a measurement of you. Use it as a starting point, log what you eat, and adjust after a few weeks if things don't go the way you planned." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why won't the calories go below 1,200?",
+      "acceptedAnswer": { "@type": "Answer", "text": "1,200 kcal a day for women and 1,500 for men is the usual floor for eating without a doctor or dietitian supervising. This calculator and Plated raise any lower result to it." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="/" class="wordmark"><span>PLA</span>TED</a>
+    <div class="bar-end">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/blog/">Blog</a>
+        <a href="/guide/">How-to guide</a>
+        <a href="/support/">Support</a>
+      </nav>
+      <a class="store-badge store-badge-sm" href="https://apps.apple.com/app/apple-store/id6784593510?pt=129024014&amp;ct=site-tool-macros&amp;mt=8"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs mono">Macro calculator</p>
+  <h1>Macro calculator</h1>
+  <p class="lede">Your daily calories and grams of protein, carbs and fat, from your body, how active your week is and what you're training for. It's the same formula Plated uses to set your targets.</p>
+
+  <div class="tool">
+    <form class="tool-in" id="calc" novalidate>
+      <div class="tool-head">
+        <h2>About you</h2>
+        <div class="units" role="group" aria-label="Units">
+          <button type="button" data-unit="us" aria-pressed="true">lb, ft</button>
+          <button type="button" data-unit="metric" aria-pressed="false">kg, cm</button>
+        </div>
+      </div>
+      <div class="fields">
+        <label class="field"><span>Sex, for the formula</span><select id="sex"><option value="male">Male</option><option value="female">Female</option></select></label>
+        <label class="field"><span>Age</span><input id="age" type="number" inputmode="numeric" min="18" max="100" step="1" value="28"></label>
+        <label class="field"><span>Weight (<span class="u-w">lb</span>)</span><input id="weight" type="number" inputmode="decimal" min="0" step="any" value="180"></label>
+        <div class="field" id="h-us"><span>Height</span><div class="pair-h"><label><input id="ft" type="number" inputmode="numeric" min="3" max="8" step="1" value="5" aria-label="Height, feet"><small>ft</small></label><label><input id="in" type="number" inputmode="decimal" min="0" max="11.99" step="any" value="10" aria-label="Height, inches"><small>in</small></label></div></div>
+        <label class="field" id="h-metric" hidden><span>Height (cm)</span><input id="cm" type="number" inputmode="decimal" min="0" step="any" value="178"></label>
+      </div>
+      <label class="field"><span>How active is a normal week?</span>
+        <select id="activity">
+          <option value="1.2">Sedentary: desk job, little or no exercise</option>
+          <option value="1.375">Lightly active: exercise 1 to 3 days a week</option>
+          <option value="1.55" selected>Moderately active: exercise 3 to 5 days a week</option>
+          <option value="1.725">Very active: exercise 6 to 7 days a week</option>
+          <option value="1.9">Extremely active: training twice a day, or a physical job</option>
+        </select>
+      </label>
+      <label class="field" style="margin-top:14px"><span>What are you training for?</span>
+        <select id="goal">
+          <option value="Build Muscle" selected>Build muscle: 300 kcal over maintenance</option>
+          <option value="Pure Strength">Strength: 200 kcal over maintenance</option>
+          <option value="Athletic / Recomp">Recomp: maintenance, extra protein</option>
+          <option value="Maintain">Maintain: maintenance calories</option>
+          <option value="Lose Fat">Lose fat: 500 kcal under maintenance</option>
+        </select>
+      </label>
+      <button class="go" type="submit">Work out my macros</button>
+      <p class="err" id="err" role="alert"></p>
+    </form>
+    <section class="tool-out" aria-labelledby="out-h">
+      <h2 id="out-h">Your daily targets</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p class="big" id="kcal">3,080 kcal</p>
+        <ul class="macros" id="macros">
+          <li><b>216 g</b> protein <span>864 kcal</span></li>
+          <li><b>392 g</b> carbs <span>1,568 kcal</span></li>
+          <li><b>72 g</b> fat <span>648 kcal</span></li>
+        </ul>
+        <p class="small" id="tdee">Maintenance (TDEE): 2,779 kcal a day.</p>
+        <p class="small" id="floor"></p>
+      </div>
+      <div class="tool-cta">
+        <p>Plated sets these targets for you in grams when you sign up. Logging food against them, with the barcode scanner, is free.</p>
+        <a href="https://apps.apple.com/app/apple-store/id6784593510?pt=129024014&amp;ct=site-tool-macros&amp;mt=8">Get Plated on the App Store</a>
+      </div>
+    </section>
+  </div>
+  <p class="src" style="margin-top:14px">An estimate for adults from a standard formula, not medical or nutrition advice. If you're pregnant, nursing or managing a health condition, ask a doctor or dietitian.</p>
+
+  <article class="post">
+    <section>
+      <h2>How it's worked out</h2>
+      <p>Every step below is the same one Plated takes when it sets your targets.</p>
+      <h3>1. Your resting rate (BMR)</h3>
+      <p>The Mifflin-St Jeor equation, with weight in kilograms and height in centimetres:</p>
+      <ul>
+        <li>Men: 10 &times; weight + 6.25 &times; height &minus; 5 &times; age + 5</li>
+        <li>Women: 10 &times; weight + 6.25 &times; height &minus; 5 &times; age &minus; 161</li>
+      </ul>
+      <h3>2. Maintenance (TDEE)</h3>
+      <p>BMR times a factor for your week: 1.2 sedentary, 1.375 lightly active, 1.55 moderately active, 1.725 very active, 1.9 extremely active.</p>
+      <h3>3. Calories for your goal</h3>
+      <div class="scroll">
+        <table class="examples">
+          <thead><tr><th>Goal</th><th class="n">Calories</th><th class="n">Protein per lb</th><th>Fat</th></tr></thead>
+          <tbody>
+            <tr><td>Build muscle</td><td class="n">TDEE + 300</td><td class="n">1.2 g</td><td>0.4 g per lb</td></tr>
+            <tr><td>Strength</td><td class="n">TDEE + 200</td><td class="n">1.1 g</td><td>25% of calories</td></tr>
+            <tr><td>Recomp</td><td class="n">TDEE</td><td class="n">1.25 g</td><td>25% of calories</td></tr>
+            <tr><td>Maintain</td><td class="n">TDEE</td><td class="n">1.0 g</td><td>25% of calories</td></tr>
+            <tr><td>Lose fat</td><td class="n">TDEE &minus; 500</td><td class="n">1.2 g</td><td>0.35 g per lb</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>4. Carbs get the rest</h3>
+      <p>Protein and carbs have 4 kcal a gram and fat has 9, so carbs are whatever calories are left after protein and fat, divided by 4.</p>
+      <h3>5. The floors</h3>
+      <p>Calories never go below 1,200 a day for women or 1,500 for men, fat never below 30 g and carbs never below 50 g. If a floor pushes the macros past the calorie figure, the calories follow the macros.</p>
+    </section>
+
+    <section>
+      <figure class="wide"><img src="/assets/blog/macros-grams.jpg" alt="Plated's nutrition screen: 2,495 of 2,876 kcal eaten, with protein, carbs and fat in grams against their targets" width="900" height="634" loading="lazy"><figcaption>Your targets in Plated: calories and each macro in grams, filling up as you log food.</figcaption></figure>
+      <h2>Your targets in Plated</h2>
+      <p>When you sign up, Plated asks the same questions as this page, one at a time, and sets your calories and macros in grams. You can change any of them later.</p>
+      <p>Then you log food against them: search, scan a barcode, copy a meal from another day, or save a recipe. The rings above fill up as you go.</p>
+      <p><a href="/guide/nutrition/">How logging food works in Plated</a></p>
+    </section>
+
+    <section class="faq">
+      <h2>Common questions</h2>
+      <h3>What is TDEE?</h3>
+      <p>Total daily energy expenditure: an estimate of the calories you burn in a day, counting your training and everything else. It is your resting rate (BMR) times a factor for how active your week is. Eating about your TDEE keeps your weight about where it is.</p>
+      <h3>How much protein should I eat?</h3>
+      <p>This calculator, like Plated, sets protein from body weight: 1.2 g per lb to build muscle, 1.1 g for strength, 1.25 g for a recomp, 1.0 g to maintain and 1.2 g to lose fat. In kilograms that is about 2.2 to 2.75 g per kg.</p>
+      <h3>How accurate is a macro calculator?</h3>
+      <p>It is an estimate. The formula gives the average for people with your age, height, weight and activity, not a measurement of you. Use it as a starting point, log what you eat, and adjust after a few weeks if things don't go the way you planned.</p>
+      <h3>Why won't the calories go below 1,200?</h3>
+      <p>1,200 kcal a day for women and 1,500 for men is the usual floor for eating without a doctor or dietitian supervising. This calculator and Plated raise any lower result to it.</p>
+      <p>Weighing food in ounces? The <a href="/tools/weight-converter/">weight converter</a> turns grams into ounces and back.</p>
+    </section>
+  </article>
+
+<aside class="cta">
+  <div>
+    <p class="mono accent">Try Plated</p>
+    <h2>Food, lifting and runs in one app</h2>
+    <p>Free on iPhone: food logging, the barcode scanner and macro goals in grams.</p>
+  </div>
+  <a class="store-badge" href="https://apps.apple.com/app/apple-store/id6784593510?pt=129024014&amp;ct=site-tool-macros&amp;mt=8"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+</aside>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a href="/" class="wordmark"><span>PLA</span>TED</a>
+      <p class="copy" style="margin-top:8px">&copy; 2026 Kaiser Axiom LLC. All rights reserved.</p>
+    </div>
+    <div class="foot-links">
+      <a href="/tools/macro-calculator/">Macro calculator</a>
+      <a href="/tools/weight-converter/">Kg to lb converter</a>
+      <a href="/blog/">Blog</a>
+      <a href="/guide/">How-to guide</a>
+      <a href="/alternatives/">Compare</a>
+      <a href="/support/">Support</a>
+      <a href="mailto:support@plated-fitness.com">Contact</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function () {
+  // A copy of calculateMacros in the app (src/utils/macroCalc.ts), so the page
+  // and the app give the same numbers for the same answers.
+  var PROTEIN_PER_LB = { 'Lose Fat': 1.2, 'Build Muscle': 1.2, 'Pure Strength': 1.1, 'Athletic / Recomp': 1.25, 'Maintain': 1.0 };
+  function macros(sex, age, weightLbs, heightIn, mult, goal) {
+    var weightKg = weightLbs * 0.453592, heightCm = heightIn * 2.54;
+    var bmr = sex === 'female'
+      ? 10 * weightKg + 6.25 * heightCm - 5 * age - 161
+      : 10 * weightKg + 6.25 * heightCm - 5 * age + 5;
+    var tdee = Math.round(bmr * mult);
+    var calories = tdee;
+    if (goal === 'Lose Fat') calories = tdee - 500;
+    else if (goal === 'Build Muscle') calories = tdee + 300;
+    else if (goal === 'Pure Strength') calories = tdee + 200;
+    var floor = sex === 'male' ? 1500 : 1200, floored = calories < floor;
+    calories = Math.max(calories, floor);
+    var protein = Math.round(weightLbs * (PROTEIN_PER_LB[goal] || 1.2));
+    var fat;
+    if (goal === 'Lose Fat') fat = Math.round(weightLbs * 0.35);
+    else if (goal === 'Build Muscle') fat = Math.round(weightLbs * 0.4);
+    else fat = Math.round((calories * 0.25) / 9);
+    fat = Math.max(fat, 30);
+    var carbs = Math.max(Math.round((calories - protein * 4 - fat * 9) / 4), 50);
+    var macroCalories = protein * 4 + carbs * 4 + fat * 9;
+    return { calories: Math.max(Math.round(calories), macroCalories), protein: protein, carbs: carbs, fat: fat, tdee: tdee, floored: floored, floor: floor };
+  }
+  window.platedMacros = macros; // for checking against the app's function
+
+  var $ = function (id) { return document.getElementById(id); };
+  var unit = 'us', form = $('calc'), err = $('err');
+  var num = function (x) { return Math.round(x).toLocaleString('en-US'); };
+  function fail(msg, el) {
+    err.textContent = msg;
+    form.querySelectorAll('input').forEach(function (i) { i.removeAttribute('aria-invalid'); });
+    if (el) el.setAttribute('aria-invalid', 'true');
+    $('kcal').textContent = '—'; $('macros').replaceChildren(); $('tdee').textContent = 'Fix the field above to see your targets.'; $('floor').textContent = '';
+  }
+  function calc() {
+    var age = $('age').valueAsNumber, w = $('weight').valueAsNumber, lbs, inches;
+    if (!(age >= 18 && age <= 100) || age % 1) return fail('This calculator is for adults: enter an age from 18 to 100.', $('age'));
+    if (unit === 'us') {
+      lbs = w;
+      var ft = $('ft').valueAsNumber, inch = $('in').value === '' ? 0 : $('in').valueAsNumber;
+      if (!(lbs >= 66 && lbs <= 770)) return fail('Enter a weight between 66 and 770 lb.', $('weight'));
+      if (!(ft >= 3 && ft <= 8) || ft % 1) return fail('Enter your height in whole feet, 3 to 8.', $('ft'));
+      if (!(inch >= 0 && inch < 12)) return fail('Inches go from 0 to 11.', $('in'));
+      inches = ft * 12 + inch;
+    } else {
+      var cm = $('cm').valueAsNumber;
+      if (!(w >= 30 && w <= 350)) return fail('Enter a weight between 30 and 350 kg.', $('weight'));
+      if (!(cm >= 100 && cm <= 250)) return fail('Enter a height between 100 and 250 cm.', $('cm'));
+      lbs = w / 0.45359237; inches = cm / 2.54;
+    }
+    err.textContent = '';
+    form.querySelectorAll('input').forEach(function (i) { i.removeAttribute('aria-invalid'); });
+    var m = macros($('sex').value, age, lbs, inches, Number($('activity').value), $('goal').value);
+    $('kcal').textContent = num(m.calories) + ' kcal';
+    var list = $('macros'); list.replaceChildren();
+    [['protein', m.protein, 4], ['carbs', m.carbs, 4], ['fat', m.fat, 9]].forEach(function (r) {
+      var li = document.createElement('li'), b = document.createElement('b'), s = document.createElement('span');
+      b.textContent = r[1] + ' g'; s.textContent = num(r[1] * r[2]) + ' kcal';
+      li.append(b, document.createTextNode(' ' + r[0] + ' '), s); list.append(li);
+    });
+    $('tdee').textContent = 'Maintenance (TDEE): ' + num(m.tdee) + ' kcal a day.';
+    $('floor').textContent = m.floored ? 'Raised to the floor of ' + num(m.floor) + ' kcal a day.' : '';
+  }
+  document.querySelectorAll('[data-unit]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = b.getAttribute('data-unit');
+      if (next === unit) return;
+      var w = $('weight').valueAsNumber;
+      if (next === 'metric') {
+        if (w > 0) $('weight').value = String(Math.round(w * 0.45359237 * 10) / 10);
+        var ins = $('ft').valueAsNumber * 12 + ($('in').valueAsNumber || 0);
+        if (ins > 0) $('cm').value = String(Math.round(ins * 2.54));
+      } else {
+        if (w > 0) $('weight').value = String(Math.round(w / 0.45359237));
+        var total = $('cm').valueAsNumber / 2.54;
+        if (total > 0) { var f = Math.floor(total / 12), i = Math.round(total - f * 12); if (i === 12) { f++; i = 0; } $('ft').value = String(f); $('in').value = String(i); }
+      }
+      unit = next;
+      document.querySelectorAll('[data-unit]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      $('h-us').hidden = unit !== 'us'; $('h-metric').hidden = unit === 'us';
+      document.querySelector('.u-w').textContent = unit === 'us' ? 'lb' : 'kg';
+      calc();
+    });
+  });
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+})();
+</script>
+</body>
+</html>
