@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account &mdash; Plated</title>
+<meta name="description" content="How to delete your Plated Fitness account and its data, in the app or by email, and what is deleted.">
+<meta name="theme-color" content="#0D0D0D">
+<link rel="canonical" href="https://plated-fitness.com/delete-account/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+  /* Matches index.html — same single dark theme, same reasoning. */
+  :root {
+    --ground:#0D0D0D; --surface:#151515; --raised:#1C1C1C; --border:#262626; --line:#333333;
+    --text:#F0F0F0; --muted:#8C8C8C; --dim:#5E5E5E; --accent:#FF4500; --accent-d:#C93600;
+    --tint: rgba(255,69,0,.10);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin:0; background:var(--ground); color:var(--text);
+    font-family: Archivo, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap { width:100%; max-width:760px; margin:0 auto; padding:0 24px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:3px; }
+
+  .mono {
+    font-family:"IBM Plex Mono", ui-monospace, monospace;
+    font-size:11px; font-weight:500; letter-spacing:.16em; text-transform:uppercase;
+  }
+
+  header { border-bottom:1px solid var(--border); }
+  .bar { display:flex; align-items:center; justify-content:space-between; height:62px;
+         max-width:1080px; margin:0 auto; padding:0 24px; }
+  .wordmark { font-weight:900; font-size:19px; color:var(--text); text-decoration:none; letter-spacing:-.01em; }
+  .wordmark span { color:var(--accent); }
+  .back { color:var(--muted); text-decoration:none; font-size:13.5px; font-weight:500; }
+  .back:hover { color:var(--text); }
+
+  main { padding:64px 0 88px; }
+  h1 { font-size:clamp(30px,5vw,42px); font-weight:700; letter-spacing:-.03em; line-height:1.06;
+       margin:0 0 14px; text-wrap:balance; }
+  .lede { font-size:17px; color:var(--muted); margin:0 0 44px; max-width:54ch; text-wrap:pretty; }
+
+  .contact {
+    background:var(--surface); border:1px solid var(--accent);
+    background-image: linear-gradient(180deg, var(--tint), var(--surface) 60%);
+    border-radius:14px; padding:28px; margin-bottom:44px;
+  }
+  .contact p.mono { color:var(--accent); margin:0 0 10px; }
+  .contact h2 { font-size:20px; font-weight:700; margin:0 0 8px; letter-spacing:-.015em; }
+  .contact p.sub { color:var(--muted); font-size:14.5px; margin:0 0 18px; }
+  .btn {
+    display:inline-flex; align-items:center; gap:9px; background:var(--accent); color:#fff;
+    text-decoration:none; font-weight:700; font-size:14.5px; padding:13px 22px; border-radius:10px;
+    transition: background .15s ease;
+  }
+  .btn:hover { background:var(--accent-d); }
+
+  .guide-card {
+    display:block; background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    padding:24px 28px; margin-bottom:8px; text-decoration:none; transition: border-color .15s ease;
+  }
+  .guide-card:hover { border-color:var(--accent); }
+  .guide-card:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  .guide-card p.mono { color:var(--accent); margin:0 0 10px; }
+  .guide-card h2 { color:var(--text); font-size:20px; font-weight:700; margin:0 0 8px; letter-spacing:-.015em; }
+  .guide-card p.sub { color:var(--muted); font-size:14.5px; margin:0 0 12px; }
+  .guide-card .go { color:var(--accent); font-weight:600; font-size:14.5px; }
+
+  h2.sec { font-size:22px; font-weight:700; letter-spacing:-.02em; margin:44px 0 18px; }
+  h3 { font-size:16px; font-weight:600; margin:26px 0 7px; }
+  p { margin:0 0 14px; color:var(--muted); font-size:15px; }
+  p strong, li strong { color:var(--text); font-weight:600; }
+  ol, ul { color:var(--muted); font-size:15px; padding-left:22px; margin:0 0 14px; }
+  li { margin:7px 0; }
+
+  .card {
+    background:var(--surface); border:1px solid var(--border); border-radius:12px;
+    padding:22px 24px; margin-bottom:14px;
+  }
+  .card h3 { margin-top:0; }
+  .card p:last-child { margin-bottom:0; }
+
+  footer { border-top:1px solid var(--border); padding:36px 0 52px; }
+  .foot { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap;
+          max-width:1080px; margin:0 auto; padding:0 24px; }
+  .foot a { color:var(--muted); text-decoration:none; font-size:13.5px; margin-right:22px; }
+  .foot a:hover { color:var(--text); }
+  .copy { color:var(--dim); font-size:12.5px; margin:0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="/" class="wordmark"><span>PLA</span>TED</a>
+    <a href="/" class="back">&larr; Back to site</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1>Delete your Plated account</h1>
+  <p class="lede">
+    Plated Fitness is made by Kaiser Axiom LLC. You can delete your account and its data at any
+    time, in the app or by emailing us.
+  </p>
+
+  <h2 class="sec">In the app</h2>
+  <div class="card">
+    <h3>Profile &rarr; Settings &rarr; Delete account</h3>
+    <p>
+      Confirm twice and it takes effect immediately. There's no request to send and no waiting
+      period. This works the same on iPhone and Android.
+    </p>
+  </div>
+
+  <h2 class="sec">Without the app</h2>
+  <div class="card">
+    <h3>Email us</h3>
+    <p>
+      If you no longer have the app, email
+      <a href="mailto:support@plated-fitness.com?subject=Delete%20my%20account">support@plated-fitness.com</a>
+      from the email address you signed up with, with the subject <strong>Delete my account</strong>.
+      We delete the account within 30 days, usually much sooner, and reply to confirm when it's done.
+      If you can't send from that address, tell us your Plated username and we'll confirm it's you
+      before deleting anything.
+    </p>
+  </div>
+
+  <h2 class="sec">What is deleted</h2>
+  <div class="card">
+    <p>
+      Your account, profile, logs (food, workouts, runs, body weight and measurements), media,
+      posts, likes, follows and subscription record.
+    </p>
+    <p>
+      Comments you left on other people's posts are anonymised to <strong>[deleted]</strong> rather
+      than erased, so other people's conversations don't collapse into holes.
+    </p>
+    <p>
+      Backups are purged on a rolling 30-day cycle, so a copy can remain in a backup for up to 30
+      days after deletion.
+    </p>
+  </div>
+
+  <h2 class="sec">Your subscription</h2>
+  <div class="card">
+    <p>
+      Deleting your account doesn't cancel a Plated Pro subscription, because Apple or Google bills
+      it. Cancel it first: on iPhone in <strong>Settings &rarr; your name &rarr; Subscriptions</strong>,
+      on Android in the <strong>Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.
+    </p>
+  </div>
+
+  <h2 class="sec">Company</h2>
+  <p>
+    Kaiser Axiom LLC, 2501 Chatham Rd, Suite N, Springfield, IL 62704, USA<br>
+    Email: <a href="mailto:support@plated-fitness.com">support@plated-fitness.com</a><br>
+    <a href="/privacy/">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="/support/">Support</a>
+  </p>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <a href="/support/">Support</a>
+      <a href="/guide/">Guide</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </div>
+    <p class="copy">&copy; 2026 Kaiser Axiom LLC</p>
+  </div>
+</footer>
+
+</body>
+</html>
