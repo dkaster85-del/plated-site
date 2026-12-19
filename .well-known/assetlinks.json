@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dkaise.platedfitness",
+      "sha256_cert_fingerprints": [
+        "EE:61:55:7A:C2:E5:A2:76:EF:DD:87:99:52:EF:92:E0:5E:E7:87:7E:5D:7A:1C:AB:EF:F8:EB:9C:C4:43:C7:AA",
+        "76:07:F4:0A:EA:1A:66:7F:5A:75:14:1E:4C:7C:19:2A:95:93:63:EB:69:8E:C5:D3:7C:0E:C3:0F:C2:AC:5B:66",
+        "01:FC:7F:C8:2C:CF:90:AC:41:BB:19:CC:7C:9A:FD:73:93:BB:2A:FF:EC:2B:B0:59:9B:58:E9:7F:4E:74:CF:DD",
+        "DD:76:C7:8D:FA:80:86:5A:43:F2:F3:E5:8D:EA:D1:61:A7:B7:A3:15:A5:9B:AA:55:2D:EB:E3:1C:88:2B:A2:37"
+      ]
+    }
+  }
+]
