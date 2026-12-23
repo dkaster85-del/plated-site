@@ -33,6 +33,17 @@ nav a:hover { color: var(--text); }
 .store-badge { display: inline-block; line-height: 0; border-radius: 9px; flex: none; }
 .store-badge img { display: block; height: 50px; width: auto; }
 .store-badge.store-badge-sm img { height: 40px; }
+/* Google's own badge, served from Google and never redrawn. Its file carries a
+   clear margin (41 of 646 px a side), so it is drawn larger and pulled in for
+   the two badges to stand the same height. */
+.store-badges { display: flex; flex-wrap: wrap; gap: 12px; }
+.play-badge { height: 50px; overflow: hidden; }
+.play-badge img { height: 74.4px; margin: -12.2px; }
+.play-badge.store-badge-sm { height: 40px; }
+.store-badge.play-badge.store-badge-sm img { height: 59.5px; margin: -9.75px; }
+/* The header has room for one badge: the visitor's own store. */
+.for-android, .android .for-apple { display: none; }
+.android .for-android { display: inline-block; }
 
 main.wrap { padding-top: 44px; padding-bottom: 24px; }
 .crumbs { color: var(--muted); margin: 0 0 14px; }

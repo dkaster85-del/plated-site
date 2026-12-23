@@ -1,14 +1,14 @@
 # Plated
 
-> Plated (App Store name "Plated: Gym & Calorie Tracker") is an iPhone app for food, lifting and running in one place: meals and macros, sets and personal records, GPS runs, and a social feed for sharing workouts with friends. It is made by Kaiser Axiom LLC.
+> Plated (App Store name "Plated: Gym & Calorie Tracker") is an app for iPhone and Android for food, lifting and running in one place: meals and macros, sets and personal records, GPS runs, and a social feed for sharing workouts with friends. It is made by Kaiser Axiom LLC.
 
 ## What is free
 
-Plated is free to download. These are free: food logging, the barcode scanner, macro goals in grams, logging sets and personal records, GPS runs with splits, pace and elevation, Apple Health sync, up to 4 saved workout templates, importing workout history if your old app exports a CSV file, and the social feed (posting workouts and runs, following people, likes, comments, private profiles, PR stickers). Free accounts browse the last 60 days of workout history; everything logged is kept.
+Plated is free to download. These are free: food logging, the barcode scanner, macro goals in grams, logging sets and personal records, GPS runs with splits, pace and elevation, Apple Health sync on iPhone, steps and distance from Health Connect on Android, up to 4 saved workout templates, importing workout history if your old app exports a CSV file, and the social feed (posting workouts and runs, following people, likes, comments, private profiles, PR stickers). Free accounts browse the last 60 days of workout history; everything logged is kept.
 
 ## Plated Pro
 
-Plated Pro is an optional subscription: $9.99 a month or $59.99 a year in the US (prices as of November 2026), with a 7-day free trial, billed through Apple. It adds progressive overload suggestions (the next weight and reps, worked out from your history), training analytics and a muscle heatmap, the AI label scanner and AI food lookup, Fill My Macros dinner suggestions, micronutrients against the Daily Value, live heart rate from a strap or watch, the full workout history, comparing your calendar and muscle heatmap with friends, rest-day targets, the plate calculator, workout, exercise, set and streak stickers, your day's totals with a food counted in as you log it, and unlimited workout templates. Comparing one lift from a friend's post with your own is free.
+Plated Pro is an optional subscription: $9.99 a month or $59.99 a year in the US (prices as of November 2026), with a 7-day free trial, billed through the App Store or Google Play. It adds progressive overload suggestions (the next weight and reps, worked out from your history), training analytics and a muscle heatmap, the AI label scanner and AI food lookup, Fill My Macros dinner suggestions, micronutrients against the Daily Value, live heart rate from a strap or watch, the full workout history, comparing your calendar and muscle heatmap with friends, rest-day targets, the plate calculator, workout, exercise, set and streak stickers, your day's totals with a food counted in as you log it, and unlimited workout templates. Comparing one lift from a friend's post with your own is free.
 
 Calorie and macro targets in Plated are estimates from formulas and the numbers you enter. They are not medical or nutrition advice.
 
@@ -22,6 +22,7 @@ Calorie and macro targets in Plated are estimates from formulas and the numbers 
 - [Weight converter](https://plated-fitness.com/tools/weight-converter/): kilograms and pounds, and grams and ounces, both ways, with tables for weight plates, common lift totals and food servings
 - [Exercise library](https://plated-fitness.com/exercises/): the exercises in Plated's exercise list that have a picture, by muscle group, with step-by-step guides to 25 main lifts (bench press, back squat, deadlift, pull-up and others) and the muscles each one works
 - [Download on the App Store](https://apps.apple.com/app/apple-store/id6784593510?pt=129024014&ct=llms-txt&mt=8)
+- [Get it on Google Play](https://play.google.com/store/apps/details?id=com.dkaise.platedfitness&referrer=utm_source%3Dllms-txt)
 
 ## How to use Plated
 
