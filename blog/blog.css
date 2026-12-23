@@ -22,6 +22,9 @@
 .post table { margin: 6px 0 10px; }
 .post td.yes { color: var(--accent); font-weight: 600; }
 .post td.no { color: var(--muted); }
+.ex img { max-width: 380px; }
+.chart { max-width: 640px; }
+.chart svg { display: block; width: 100%; height: auto; }
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 22px 0 8px; }
 .shots figure { margin: 0; }
 .shots img { display: block; width: 100%; max-width: 300px; height: auto; border-radius: 16px; border: 1px solid var(--border); }
