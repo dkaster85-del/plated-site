@@ -256,9 +256,12 @@
   .play-badge img { height: 74.4px; margin: -12.2px; }
   .play-badge.store-badge-sm { height: 40px; }
   .play-badge.store-badge-sm img { height: 59.5px; margin: -9.75px; }
-  /* The header has room for one badge: the visitor's own store. */
+  /* A wide header shows both badges; a narrow one, the visitor's own store. */
   .for-android, .android .for-apple { display: none; }
   .android .for-android { display: inline-block; }
+  @media (min-width: 1080px) {
+    .for-android, .android .for-apple { display: inline-block; }
+  }
   .store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
   /* ── Phones ───────────────────────────────────────────────────────────── */
