@@ -41,9 +41,10 @@ nav a:hover { color: var(--text); }
 .play-badge img { height: 74.4px; margin: -12.2px; }
 .play-badge.store-badge-sm { height: 40px; }
 .store-badge.play-badge.store-badge-sm img { height: 59.5px; margin: -9.75px; }
-/* The header has room for one badge: the visitor's own store. */
+/* A wide header shows both badges; a narrow one, the visitor's own store. */
 .for-android, .android .for-apple { display: none; }
 .android .for-android { display: inline-block; }
+@media (min-width: 960px) { .for-android, .android .for-apple { display: inline-block; } .for-apple + .for-android { margin-left: -16px; } }
 
 main.wrap { padding-top: 44px; padding-bottom: 24px; }
 .crumbs { color: var(--muted); margin: 0 0 14px; }
